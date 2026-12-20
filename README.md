@@ -1,7 +1,7 @@
 
 # Blockchain Car Mileage Tracker
 
-[![Hits](https://hits.sh/github.com/vmsaif/blockChainCarMilageTracker.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/blockChainCarMilageTracker/)
+[![Hits](https://hits.sh/github.com/afkdojo/blockChainCarMilageTracker.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/blockChainCarMilageTracker/)
 
 ## Objective
 
